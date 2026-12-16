@@ -1,14 +1,22 @@
 (function(){
 var d=document,$=function(s){return d.querySelector(s)},mb=$('#mb'),nav=$('#nav');
-mb.addEventListener('click',function(){var o=nav.classList.toggle('on');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+var bd=d.body,rest=[].slice.call(d.querySelectorAll('main,footer,.top,.mbar,.hd>.w>.logo'));
+function drawer(o){nav.classList.toggle('on',o);d.documentElement.classList.toggle('lock',o);mb.setAttribute('aria-expanded',o);rest.forEach(function(x){x.inert=o});if(!o)ds.forEach(function(x){x.open=false});(o?$('#mx'):mb).focus({preventScroll:true})}
+mb.addEventListener('click',function(e){e.stopPropagation();drawer(true)});$('#mx').addEventListener('click',function(){drawer(false)});
+d.addEventListener('click',function(e){if(nav.classList.contains('on')&&!e.target.closest('#nav'))drawer(false)});
+matchMedia('(min-width:1081px)').addEventListener('change',function(){if(nav.classList.contains('on'))drawer(false)});
+var ly=scrollY;function sc(){var y=scrollY;bd.classList.toggle('sc',y>60);if(Math.abs(y-ly)>6){bd.classList.toggle('nh',y>ly&&y>260&&!nav.querySelector('[open]')&&!nav.classList.contains('on'));ly=y}}
+addEventListener('scroll',sc,{passive:true});
 var ds=[].slice.call(nav.querySelectorAll('details'));
 ds.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)ds.forEach(function(y){if(y!==x)y.open=false})})});
+sc();nav.addEventListener('focusin',function(){bd.classList.remove('nh')});
+ds.forEach(function(x){x.querySelector('.bk').addEventListener('click',function(){x.open=false;x.firstElementChild.focus()});x.addEventListener('toggle',function(){if(x.open&&nav.classList.contains('on')){nav.scrollTop=0;x.querySelector('.bk').focus({preventScroll:true})}})});
 var hov=matchMedia('(hover:hover) and (min-width:1081px)'),tm;
 ds.forEach(function(x){x.addEventListener('mouseenter',function(){if(!hov.matches)return;clearTimeout(tm);tm=setTimeout(function(){x.open=true},90)});
 x.addEventListener('mouseleave',function(){if(!hov.matches)return;clearTimeout(tm);tm=setTimeout(function(){x.open=false},260)});
 x.firstElementChild.addEventListener('click',function(e){if(hov.matches&&e.detail>0){e.preventDefault();clearTimeout(tm);x.open=true}})});
 d.addEventListener('click',function(e){if(!e.target.closest('#nav'))ds.forEach(function(x){x.open=false})});
-d.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(x){if(x.open){x.open=false;x.firstElementChild.focus()}})});
+d.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var o=ds.filter(function(x){return x.open})[0];if(o){o.open=false;o.firstElementChild.focus()}else if(nav.classList.contains('on'))drawer(false)});
 d.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var l=d.querySelectorAll(b.dataset.open+' details'),o=b.dataset.s!=='1';l.forEach(function(x){x.open=o});b.dataset.s=o?'1':'';b.textContent=o?'Close all days':'Open all days'})});
 d.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var m=[];new FormData(f).forEach(function(v,k){if(v)m.push(k+': '+v)});var t='Hello Altitude Thrill,\n\n'+m.join('\n');
 if(e.submitter&&e.submitter.value==='mail')location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent('Trip enquiry'+(f.Trip.value?': '+f.Trip.value:''))+'&body='+encodeURIComponent(t);
