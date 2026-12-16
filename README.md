@@ -20,6 +20,7 @@ In a trip file, set `"hideAltitude": false` to show its altitude chart once the 
 1. Take a full backup of the WordPress files and database.
 2. Upload everything inside `dist/`.
    - Cloudflare Pages or Netlify use `_redirects` and `_headers`.
+   - Vercel uses `vercel.json`. The build writes it, so commit it when it changes. Test addresses ending in vercel.app are hidden from Google.
    - Apache or LiteSpeed hosting uses `.htaccess` (a hidden file, so make sure it is uploaded).
    - Plain nginx uses neither. The redirects must be added to its settings.
 3. Open some old addresses and check that they work.

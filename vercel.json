@@ -1,0 +1,214 @@
+{
+ "framework": null,
+ "installCommand": "",
+ "buildCommand": "node build.mjs",
+ "outputDirectory": "dist",
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/activities/skydiving{/}?",
+   "destination": "/activities/",
+   "statusCode": 301
+  },
+  {
+   "source": "/activities/thrilling-on-air{/}?",
+   "destination": "/activities/",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip-types/dog-friendly{/}?",
+   "destination": "/trip-types/",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip-types/pilligram-trips{/}?",
+   "destination": "/trip-types/",
+   "statusCode": 301
+  },
+  {
+   "source": "/category/tibet{/}?",
+   "destination": "/nepal-travel-guide/",
+   "statusCode": 301
+  },
+  {
+   "source": "/category/tibet-tours{/}?",
+   "destination": "/nepal-travel-guide/",
+   "statusCode": 301
+  },
+  {
+   "source": "/home{/}?",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/about{/}?",
+   "destination": "/about-us/",
+   "statusCode": 301
+  },
+  {
+   "source": "/contact{/}?",
+   "destination": "/contact-us/",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog{/}?",
+   "destination": "/nepal-travel-guide/",
+   "statusCode": 301
+  },
+  {
+   "source": "/is-nepal-safe-to-travel{/}?",
+   "destination": "/is-nepal-safe-to-travel-2026/",
+   "statusCode": 301
+  },
+  {
+   "source": "/annapurna-circuit-with-tilicho-lake-trek{/}?",
+   "destination": "/annapurna-circuit-with-tilicho-lake/",
+   "statusCode": 301
+  },
+  {
+   "source": "/altitudethrilladventure-com-trekshttps-altitudethrilladventure-com-treks{/}?",
+   "destination": "/treks/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ebc-heli-tour{/}?",
+   "destination": "/trip/everest-base-camp-trek-with-helicopter-return/",
+   "statusCode": 301
+  },
+  {
+   "source": "/mt-kailash-hilsa{/}?",
+   "destination": "/trip/kailash-mansarovar-yatra-overland-10-days/",
+   "statusCode": 301
+  },
+  {
+   "source": "/padmasambhava-pilgrim-tour{/}?",
+   "destination": "/destinations/nepal/",
+   "statusCode": 301
+  },
+  {
+   "source": "/travelers-information{/}?",
+   "destination": "/trekking-kit/",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip-search-result{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/checkout{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/wp-travel-checkout{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/wp-travel-checkout-2{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/wp-travel-engine-checkout-2{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/wp-travel-dashboard{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/my-account{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/wishlist{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/thank-you{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/thank-you-2{/}?",
+   "destination": "/trip/",
+   "statusCode": 301
+  },
+  {
+   "source": "/sitemap_index.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/post-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/page-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/team_member-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/destination-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/activities-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  }
+ ],
+ "headers": [
+  {
+   "source": "/img/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/fonts/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "has": [
+    {
+     "type": "host",
+     "value": ".*\\.vercel\\.app"
+    }
+   ],
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  }
+ ]
+}

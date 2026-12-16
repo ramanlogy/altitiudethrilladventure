@@ -178,6 +178,11 @@ ExpiresByType text/html "access plus 0 seconds"
 AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
 </IfModule>
 `);
+/* Vercel reads vercel.json before the build, so this file is written here and must be committed */
+const cache=s=>({source:s,headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]});
+if(!process.env.VERCEL) fs.writeFileSync(path.join(root,'vercel.json'),JSON.stringify({framework:null,installCommand:'',buildCommand:'node build.mjs',outputDirectory:'dist',trailingSlash:true,
+  redirects:RED.map(([a,b])=>({source:a.endsWith('/')?a.slice(0,-1)+'{/}?':a,destination:b,statusCode:301})),
+  headers:[cache('/img/(.*)'),cache('/fonts/(.*)'),{source:'/(.*)',has:[{type:'host',value:'.*\\.vercel\\.app'}],headers:[{key:'X-Robots-Tag',value:'noindex'}]}]},null,1)+'\n');
 fs.writeFileSync(path.join(D,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${pagesOut.map(p=>`<url><loc>${abs(p.url)}</loc>${p.mod?`<lastmod>${p.mod}</lastmod>`:''}${IM[p.image]?`<image:image><image:loc>${ogImg(p.image)}</image:loc></image:image>`:''}</url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(D,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${S.url}/sitemap.xml\n`);
 /* links copied from old text that point to pages that do not exist become plain text */
