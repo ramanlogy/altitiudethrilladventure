@@ -3,6 +3,10 @@ var d=document,$=function(s){return d.querySelector(s)},mb=$('#mb'),nav=$('#nav'
 mb.addEventListener('click',function(){var o=nav.classList.toggle('on');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
 var ds=[].slice.call(nav.querySelectorAll('details'));
 ds.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)ds.forEach(function(y){if(y!==x)y.open=false})})});
+var hov=matchMedia('(hover:hover) and (min-width:1081px)'),tm;
+ds.forEach(function(x){x.addEventListener('mouseenter',function(){if(!hov.matches)return;clearTimeout(tm);tm=setTimeout(function(){x.open=true},90)});
+x.addEventListener('mouseleave',function(){if(!hov.matches)return;clearTimeout(tm);tm=setTimeout(function(){x.open=false},260)});
+x.firstElementChild.addEventListener('click',function(e){if(hov.matches&&e.detail>0){e.preventDefault();clearTimeout(tm);x.open=true}})});
 d.addEventListener('click',function(e){if(!e.target.closest('#nav'))ds.forEach(function(x){x.open=false})});
 d.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(x){if(x.open){x.open=false;x.firstElementChild.focus()}})});
 d.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var l=d.querySelectorAll(b.dataset.open+' details'),o=b.dataset.s!=='1';l.forEach(function(x){x.open=o});b.dataset.s=o?'1':'';b.textContent=o?'Close all days':'Open all days'})});
