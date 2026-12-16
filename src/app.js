@@ -9,6 +9,7 @@ d.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click'
 d.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var m=[];new FormData(f).forEach(function(v,k){if(v)m.push(k+': '+v)});var t='Hello Altitude Thrill,\n\n'+m.join('\n');
 if(e.submitter&&e.submitter.value==='mail')location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent('Trip enquiry'+(f.Trip.value?': '+f.Trip.value:''))+'&body='+encodeURIComponent(t);
 else window.open('https://wa.me/'+f.dataset.wa+'?text='+encodeURIComponent(t),'_blank','noopener')})});
+var rp=$('.rp');if(rp)rp.addEventListener('click',function(){var o=$('.rt').classList.toggle('off');rp.setAttribute('aria-pressed',o);rp.textContent=o?'Play':'Pause'});
 var F=$('#filter');if(F){var cs=[].slice.call(d.querySelectorAll('.card')),q=new URLSearchParams(location.search);
 ['q','r','d','l'].forEach(function(k){if(q.get(k))F.elements[k].value=q.get(k)});
 var run=function(){var w=F.q.value.toLowerCase().trim().split(/\s+/),r=F.r.value,l=F.l.value,z=F.elements.d.value.split('-'),n=0;
