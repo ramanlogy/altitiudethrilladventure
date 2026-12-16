@@ -1,0 +1,141 @@
+{
+ "slug": "everest-view-trek",
+ "title": "Everest View Trek",
+ "seoTitle": "Everest View Trek | Altitude Thrill",
+ "seoDescription": "Everest View Trek is often regarded as one of the best short treks in Nepal. Great option for people willing to experience of Himalaya.",
+ "code": "EVT",
+ "days": 8,
+ "nights": 0,
+ "price": 1199,
+ "salePrice": null,
+ "minPax": null,
+ "maxPax": null,
+ "featured": true,
+ "destination": [
+  "nepal",
+  "everest"
+ ],
+ "activities": [
+  "trekking",
+  "hiking"
+ ],
+ "tripTypes": [
+  "cultural",
+  "nature-friendly"
+ ],
+ "difficulty": [
+  "medium"
+ ],
+ "modified": "2025-09-25",
+ "image": "2024-02-everest-view-trek",
+ "imageAlt": "Everest View Trek",
+ "gallery": [],
+ "map": null,
+ "highlights": [
+  "Embrace the breathtaking views of iconic peaks like Mt Everest, Lhotse, and Ama Dablam.",
+  "Connect with Local people and enjoy the lively Sherpa culture.",
+  "Explore the Namche Bazzar's unique local handmade items.",
+  "Soak into the simplicity and purity of Buddhist monks at Tengboche."
+ ],
+ "intro": "",
+ "overview": "<p>True to Its name, <strong>Everest View trekking</strong> is the tallest mountain in the world with a height of 8848m and is also known as <strong>Everest Panorama Trek</strong>, <strong>Sagarmatha</strong>, and <strong>Chomolungma</strong>. <strong>Everest view trek</strong> gives you the opportunity to satisfy the desire of seeing the very best brilliant view of Everest and closely study the way of living of Sherpa and other ethnic groups. It is also appropriate for amateur trekkers who have a short time to spend and a unique preference to see the world’s highest mountains. <strong>Everest Panorama Trek</strong> is a spectacular adventure combined with natural wonders, Himalayan peaks, and hundreds of years old monasteries.</p><p>We will also show you the magic of <strong>Everest view trekking</strong>, where you will surely enjoy the beautiful view of several Himalayan peaks such as <strong>Thamserku</strong>, <strong>Kangtenga</strong>, <strong>Kusum Kanguru</strong>, <strong>Kongde</strong>, <strong>Cholatse</strong>, and the main massive <strong>Mount Everest</strong>. The major attraction of <strong>Everest View Trek</strong> is the panoramic view of beautiful snow-capped mountains. <strong>Everest Panorama Trek</strong> will amaze you with the stunning view of four peaks: <strong>Mt Everest – 8848m</strong>, <strong>Lhotse – 8516m</strong>, <strong>Makalu – 8463m</strong>, and <strong>Cho-Oyu – 8516m</strong>, all of which are above 8000 meters.</p><p>We begin our 10-day trip in Kathmandu with a visit to UNESCO World Heritage sites before heading to the most covered region in Nepal. We will surely give you a beautiful combination of stunning Himalayas and the ever-smiling, hardworking Sherpa society and their culture.</p><p>Our company is a leading trekking agency in Nepal. We will provide you with everlasting memories and ultimate satisfaction, along with the chance of experiencing the adventure of a lifetime on the <strong>Everest Panorama Trek</strong>.</p>",
+ "itinerary": [
+  {
+   "title": "Arrival in Kathmandu (1,345m) at the Tribhuvan International Airport (TIA)",
+   "content": "<p>Upon your arrival at Tribhuvan International Airport, we offer you pick up facility from the airport and manage your stay at the most comfortable hotel in the city. You get to meet the team of trekkers and together we prepare for the trek.</p>"
+  },
+  {
+   "title": "Sightseeing around Kathmandu valley (1,345m)",
+   "content": "<p>Today would be the most exhilarating day where you will be introduced to the most pious Hindu and Buddhist religious place that is listed in the UNESCO World Heritage sites. Visit Pashupatinath temple, Boudhanath stupa, Patan Durbar Square, and Swayambhunath stupa.</p>"
+  },
+  {
+   "title": "Fly (40min) to Lukla (2,840m) by morning flight, then commence to Phakding (2,610m trek)",
+   "content": "<p>Enjoy the most scenic 40 min flying in a twin-otter plane to a small airport at the elevation of 2,840m. We head towards three hours easy walk on the legendary trekking trail through the cultured Sherpa village with its exceptional beauty. Overnight stay at Phakding.</p>"
+  },
+  {
+   "title": "Phakding to Namche Bazaar (3,441m)",
+   "content": "<p>Trek to Namche Bazaar at 3,440m. Namche Bazaar is a gateway to the Everest region. On this trek, enjoy a great view of Kusum Kanguru, Thamserku, and holy Khumbiyela mountain, and also the first view of Mount Everest. Overnight at Namche Bazaar.</p>"
+  },
+  {
+   "title": "Namche Bazaar/ Acclimatization (3,441m)",
+   "content": "<p>Spend the day resting or hike uphill to the villages of Khunde and Khumjung. Visit government offices, Internet cafes, shops, and a colorful market. Visit the Everest National Park for glimpses of Mt Everest, Lhotse, Kongde, Ama Dablam, Thamserku, etc. Overnight at Namche Bazaar.</p>"
+  },
+  {
+   "title": "Namche Bazaar to Tengboche (3,867m)",
+   "content": "<p>Trek towards Tengboche, enjoying breathtaking views of the Himalayas including Everest, Lhotse, Ama Dablam, and Kwangde. Tengboche is home to the largest monastery in the Khumbu region. Overnight at Tengboche.</p>"
+  },
+  {
+   "title": "Tengboche to Manjo (2,800m)",
+   "content": "<p>From Tengboche, a steep descent will take us through rhododendron bushes and fir trees to the Dudh Koshi River. The journey to Manjo takes about 4-5 hours. Overnight at Manjo.</p>"
+  },
+  {
+   "title": "Manju to Lukla (2,840m)",
+   "content": "<p>The trail drops down to Chauri Kharka via Phakding and Chopping villages. After the last climb uphill from Chauri Kharka, you reach Lukla. Overnight at Lukla.</p>"
+  },
+  {
+   "title": "Fly from Lukla to Kathmandu",
+   "content": "<p>Return to Kathmandu with a 40-minute scenic flight. A farewell dinner (Nepali Food) will be organized to celebrate the successful completion of our journey. Overnight in Kathmandu.</p>"
+  },
+  {
+   "title": "Final Departure",
+   "content": "<p>Your adventure in Nepal concludes today. A representative from our company will take you to the airport approximately 3 hours before your scheduled flight.</p>"
+  }
+ ],
+ "includes": [
+  "All airport pick up / drop off and hotels transfers as per the itinerary.",
+  "Hotel in Kathmandu with breakfast as per the itinerary.",
+  "Everest national park permit.",
+  "Khumbu Entrance Fee.",
+  "Khumbu VDC entrance fee.",
+  "One porter for each two people.",
+  "Accommodation on tea houses twin sharing (private room/ Shared bathroom).",
+  "3 Meals a day – breakfast, lunch, Dinner during the trek (Anything from the menu).",
+  "Transportation by bus to Jiri.",
+  "Flight ticket (Lukla-Kathmandu).",
+  "Sightseeing tour car A/C with driver.",
+  "Farewell dinner at Nepalese cultural restaurant after the trek in Kathmandu.",
+  "All taxes and Company service charges."
+ ],
+ "excludes": [
+  "Nepal Visa fee (bring accurate USD cash and two passport size photographs).",
+  "International airfare to and from Kathmandu.",
+  "Lunch and Dinner in Kathmandu.",
+  "Monument sites entrance fees while sightseeing in Kathmandu.",
+  "Excess baggage charges.",
+  "Extra night accommodation in Kathmandu because of early arrival, late departure, and earlier return from the mountain (due to any reason) than the scheduled itinerary.",
+  "Travel and rescue insurance.",
+  "Personal expenses (phone calls, internet / Wi-Fi, laundry, bar bills - tea/coffee, hot chocolate, juice, beer, battery recharge, extra porters, bottled or boiled water, shower etc.).",
+  "Tips for guides  (Tipping is expected, but not compulsory).",
+  "Tips for porters"
+ ],
+ "faqs": [
+  {
+   "q": "What is the easiest trek to see Everest?",
+   "a": "<p>The Everest View Trek is considered one of the easiest and most accessible treks to Mount Everest. It offers breathtaking views of Everest and other Himalayan peaks without requiring the challenging ascents of longer treks. The journey usually lasts up to 9 days, making it an excellent option for those with limited time or trekking experience.</p>"
+  },
+  {
+   "q": "What is the best viewpoint for Everest?",
+   "a": "<p>One of the best viewpoints for seeing Mount Everest is a combination of Everest Base Camp at 5,364 meters (17,598 feet) and Kala Patthar at 5,545 meters (18,192 feet).</p>"
+  },
+  {
+   "q": "Where can I get a good view of Mount Everest?",
+   "a": "<p>Good views of Mount Everest can be enjoyed from various points along the Everest View Trek. Notable locations include Namche Bazaar and Tengboche Monastery, which offer stunning vistas of Everest and the surrounding Himalayas.</p>"
+  },
+  {
+   "q": "What is the elevation of the Everest View Trek?",
+   "a": "<p>The highest point of the Everest View Trek is typically around 3,880 meters (12,730 feet) at the Everest View Hotel. The trek starts from Lukla, at an altitude of approximately 2,860 meters (9,383 feet), and passes through Namche Bazaar at 3,440 meters (11,286 feet).</p>"
+  },
+  {
+   "q": "Can a beginner climb Everest?",
+   "a": "<p>Climbing Mount Everest is a highly challenging endeavor that requires significant experience, physical fitness, and acclimatization to high altitudes. It is not suitable for beginners.</p>"
+  },
+  {
+   "q": "Is the Mount Everest trek difficult?",
+   "a": "<p>The Mount Everest trek is considered one of the world's most challenging and dangerous climbs. It is not recommended for beginners with no prior experience or preparation.</p>"
+  },
+  {
+   "q": "What permits are required for the Everest View Trek?",
+   "a": "<p>Trekkers need two permits for the Everest View Trek: the Sagarmatha National Park Permit and the Khumbu Pasang Lhamu Rural Municipality Permit.</p>"
+  }
+ ]
+}

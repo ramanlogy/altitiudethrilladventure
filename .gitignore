@@ -1,0 +1,5 @@
+dist/
+node_modules/
+.DS_Store
+# Private notes for the owner, not for a public repo
+CONTENT-TO-FIX.md

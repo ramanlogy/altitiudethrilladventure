@@ -1,0 +1,55 @@
+{
+ "slug": "tibet-tour",
+ "title": "Tibet Tour",
+ "seoTitle": "Tibet Tour | Altitude Thrill",
+ "seoDescription": "Tibet Tour with Altitude Thrill Adventure Travel: 5 days from US$2200, arranged by a local team based in Lakeside, Pokhara.",
+ "code": "THT-05",
+ "days": 5,
+ "nights": 0,
+ "price": 2200,
+ "salePrice": null,
+ "minPax": null,
+ "maxPax": null,
+ "featured": false,
+ "destination": [
+  "tibet"
+ ],
+ "activities": [
+  "city-tour"
+ ],
+ "tripTypes": [
+  "cultural"
+ ],
+ "difficulty": [
+  "easy"
+ ],
+ "modified": "2025-09-25",
+ "image": "2024-02-tibet-mount-china-everest",
+ "imageAlt": "Tibet Tour",
+ "gallery": [],
+ "map": null,
+ "highlights": [],
+ "intro": "",
+ "overview": "",
+ "itinerary": [],
+ "includes": [],
+ "excludes": [],
+ "faqs": [
+  {
+   "q": "What is the best month to visit Tibet?",
+   "a": "<p>The best months to visit Tibet are April- May and September—October. The peak tourist season is from June to September, when the temperatures are more favorable, and the roads and passes are generally open. During this season, you can experience snow outside of Lhasa.</p>"
+  },
+  {
+   "q": "Are you allowed to visit Tibet?",
+   "a": "<p>Yes, you are allowed to visit Tibet, but special permits are required. Foreign travelers need a Tibet Travel Permit, which can only be obtained through authorized travel agencies.</p>"
+  },
+  {
+   "q": "Can you go to Tibet on your own?",
+   "a": "<p>No, independent travel to Tibet is generally not permitted. Foreign travelers must be part of an organized tour with a licensed travel agency. However, any lone traveler can benefit significantly from going with an informed local guide.</p>"
+  },
+  {
+   "q": "What is the local cuisine like in Tibet?",
+   "a": "<p>Tibetan cuisine features nourishing dishes, often made from locally sourced ingredients. Staples include tsampa (roasted barley flour), momo (dumplings), and thukpa (noodle soup). Meals are generally simple, providing energy in a high-altitude environment.</p>"
+  }
+ ]
+}

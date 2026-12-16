@@ -1,0 +1,84 @@
+{
+ "slug": "bhutan-tours",
+ "title": "Bhutan Tours",
+ "seoTitle": "Bhutan Tours: 8-Day Itinerary & Cost | Altitude Thrill",
+ "seoDescription": "Bhutan tours offer a unique blend of cultural heritage and natural beauty. On our 6-day journey , you’ll experience a glimpse of Nepal while spending most…",
+ "code": "BHT",
+ "days": 8,
+ "nights": 0,
+ "price": 1450,
+ "salePrice": null,
+ "minPax": null,
+ "maxPax": null,
+ "featured": true,
+ "destination": [
+  "bhutan"
+ ],
+ "activities": [],
+ "tripTypes": [
+  "budget-travel"
+ ],
+ "difficulty": [
+  "medium"
+ ],
+ "modified": "2025-09-25",
+ "image": "2025-01-01",
+ "imageAlt": "Bhutan Tours",
+ "gallery": [],
+ "map": null,
+ "highlights": [
+  "Immerse in Bhutan’s culture and traditions, including visits to sacred monasteries and vibrant festivals.",
+  "Witness stunning Himalayan landscapes, serene valleys, and unspoiled natural beauty.",
+  "Explore the pristine valleys of Paro, Thimphu, and Punakha, each offering stunning landscapes and rich heritage.",
+  "Experience traditional Bhutanese cuisine and the country’s warm hospitality.",
+  "Discover Bhutan's commitment to Gross National Happiness and sustainable living practices."
+ ],
+ "intro": "",
+ "overview": "<p><strong>Bhutan tours</strong> offer a unique blend of cultural heritage and natural beauty. On our <strong>6-day journey</strong>, you’ll experience a glimpse of Nepal while spending most of your time in the land of the Thunder Dragon, Bhutan. Before flying to Paro, Bhutan, we will explore several UNESCO World Heritage sites in Kathmandu.</p><p>During the Bhutan trip, we will visit:</p><ul><li><strong>National Memorial Chorten</strong></li><li><strong>Textile Museum</strong></li><li><strong>Heritage Museum</strong></li><li><strong>A traditional school of arts and crafts</strong></li><li><strong>Tashichho Dzong</strong></li></ul><p>We will also cross the high <strong>Dochu La Pass</strong> and hike to the enchanting <strong>Taktsang (Tiger’s Nest) Monastery</strong>.</p><p><strong>Altitude Thrill Adventure Travel</strong> is dedicated to bringing you closer to the fascinating cultural events and the unique people and places that make Nepal and Bhutan exceptional.</p>",
+ "itinerary": [
+  {
+   "title": "Arrival in Kathmandu (1,345m) at the Tribhuvan International Airport (TIA)",
+   "content": "<p>Arrival in Kathmandu at any time. Our office representative will welcome you and transfer you to the hotel. Simply enjoy the drive and relax. There will be a short briefing about the trip after transferring you to the hotel. Enjoy your overnight stay in the hotel.</p>"
+  },
+  {
+   "title": "Sightseeing around Kathmandu Valley",
+   "content": "<p>Today will be an exhilarating day where you will be introduced to the most pious Hindu and Buddhist religious places listed as UNESCO World Heritage sites. Explore Pashupatinath Temple, Boudhanath Stupa, Patan Durbar Square, and Swayambhunath Stupa.</p>"
+  },
+  {
+   "title": "Fly Kathmandu to Paro, Bhutan (2,280m)",
+   "content": "<p>Fly from Kathmandu International Airport to Paro International Airport, Bhutan, with breathtaking views of Mount Everest, Kanchenjunga, and other famous Himalayan peaks. Our representative will receive you at Paro airport and drive you to Thimphu, the capital, with leisurely stops to admire rice fields, hamlets, mountain villages, and the Thimphu River. Upon arrival, visit Tashi Cho Dzong and stay overnight at the hotel.</p>"
+  },
+  {
+   "title": "Sightseeing in Thimphu",
+   "content": "<p>After breakfast, visit Memorial Chorten, Zorig Chusum (Arts and Crafts School), Phelchey Toenkhyim (Folk Heritage Museum), and Buddha Point (Kuensel Phodrang). Later, drive to Paro. Overnight stay at a hotel in Paro.</p>"
+  },
+  {
+   "title": "Sightseeing in Paro",
+   "content": "<p>After breakfast, hike to the famous cliff-hermitage, Tiger's Nest (Taktsang), through pine and rhododendron forests. Visit Taktsang Monastery, built in the 1600s, and the oldest monastery built in the 7th century. Stay overnight at the hotel in Paro.</p>"
+  },
+  {
+   "title": "Final Departure",
+   "content": "<p>After breakfast, drive to the airport for your next destination. Our representative will take you to the airport approximately 3 hours before your scheduled flight. A representative from Altitude Thrill Adventure Travel will pick you up from TIA and drive you to your hotel or departure place.</p>"
+  }
+ ],
+ "includes": [
+  "Pick up and drop off from and to International airport.",
+  "3-night hotel in Kathmandu (first two nights and last one night).",
+  "Everest National Park permit.",
+  "Khumbu Entrance Fee.",
+  "One English-speaking government-licensed guide (insurance, experienced, salary, food, and accommodation).",
+  "One porter for each two people.",
+  "Accommodation in tea houses twin sharing (private room/ Shared bathroom).",
+  "3 Meals a day – breakfast, lunch, Dinner during the trek (Anything from the menu).",
+  "Flight ticket (Kathmandu-Lukla-Kathmandu).",
+  "Sightseeing tour car A/C with driver and cultural guide.",
+  "Farewell dinner at Nepalese cultural restaurant after the trek in Kathmandu.",
+  "All taxes and Company service charges."
+ ],
+ "excludes": [
+  "Bar and beverage bills, tea, coffee, Wi-Fi, bottled water, desserts, hot shower, battery charge.",
+  "Personal expenses, personal clothes, personal insurance for health and evacuation, and tipping.",
+  "Entrance fees for sightseeing points."
+ ],
+ "faqs": []
+}

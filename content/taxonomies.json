@@ -1,0 +1,461 @@
+{
+ "destination": [
+  {
+   "id": 47,
+   "slug": "annapurna-region",
+   "name": "Annapurna Region",
+   "parent": 35,
+   "path": "/destinations/nepal/annapurna-region/",
+   "description": [
+    "The Annapurna Region lies north of Pokhara, so many treks here start and finish close to the lakeside. Routes range from the short climb to Poon Hill to the Annapurna Circuit, which crosses the high Thorong La pass."
+   ]
+  },
+  {
+   "id": 119,
+   "slug": "australian",
+   "name": "Australian Camp",
+   "parent": 35,
+   "path": "/destinations/nepal/australian/",
+   "description": [
+    "Australian Camp is a hilltop viewpoint near Dhampus, above Pokhara, with wide views of the Annapurna range and Machhapuchhre (Fishtail)."
+   ]
+  },
+  {
+   "id": 94,
+   "slug": "bhutan",
+   "name": "Bhutan",
+   "parent": 0,
+   "path": "/destinations/bhutan/",
+   "description": [
+    "Bhutan is a Himalayan kingdom east of Nepal, known for its monasteries and dzongs. Choose a cultural tour or a trek."
+   ]
+  },
+  {
+   "id": 120,
+   "slug": "dolpa",
+   "name": "Dolpo Region",
+   "parent": 0,
+   "path": "/destinations/dolpa/",
+   "description": [
+    "Dolpo is a remote region of north-western Nepal. Its best-known sight is the deep blue Phoksundo Lake in Shey Phoksundo National Park."
+   ]
+  },
+  {
+   "id": 49,
+   "slug": "everest",
+   "name": "Everest Region",
+   "parent": 35,
+   "path": "/destinations/nepal/everest/",
+   "description": [
+    "The Everest Region, also called Khumbu, is home to the Sherpa people. Most treks begin with a flight to Lukla, pass through Namche Bazaar and continue towards Everest Base Camp, the Gokyo Lakes or the high passes."
+   ]
+  },
+  {
+   "id": 81,
+   "slug": "india",
+   "name": "India",
+   "parent": 0,
+   "path": "/destinations/india/",
+   "description": [
+    "India, officially the Republic of India, is a country in South Asia. It is the seventh-largest country in the world by area and the most populous country."
+   ]
+  },
+  {
+   "id": 58,
+   "slug": "langtang",
+   "name": "Langtang Region",
+   "parent": 35,
+   "path": "/destinations/nepal/langtang/",
+   "description": [
+    "Langtang is the closest major trekking region north of Kathmandu. Expect Tamang villages, the wide Langtang Valley and the sacred lakes of Gosaikunda."
+   ]
+  },
+  {
+   "id": 92,
+   "slug": "makalu",
+   "name": "Makalu Region",
+   "parent": 35,
+   "path": "/destinations/nepal/makalu/",
+   "description": [
+    "Makalu Base Camp is a remote trek in eastern Nepal, inside Makalu Barun National Park, below Mt. Makalu (8,485 m), the fifth-highest mountain in the world."
+   ]
+  },
+  {
+   "id": 60,
+   "slug": "manaslu",
+   "name": "Manaslu Region",
+   "parent": 35,
+   "path": "/destinations/nepal/manaslu/",
+   "description": [
+    "These treks circle Mt. Manaslu (8,163 m), the eighth-highest mountain in the world, or branch into the Tsum Valley. Manaslu is a restricted area, so you need a special permit and a guide."
+   ]
+  },
+  {
+   "id": 59,
+   "slug": "mustang",
+   "name": "Mustang Region",
+   "parent": 35,
+   "path": "/destinations/nepal/mustang/",
+   "description": [
+    "Upper Mustang is a high, dry former kingdom in the rain shadow of the Himalaya, close to Tibet. The trail leads to the walled town of Lo Manthang. A restricted-area permit is required."
+   ]
+  },
+  {
+   "id": 35,
+   "slug": "nepal",
+   "name": "Nepal",
+   "parent": 0,
+   "path": "/destinations/nepal/",
+   "description": [
+    "Nepal is an independent country in Southern Asia, between the Tibet autonomous region of China and India. It contains 8 of the world's 10 highest peaks, including Mount Everest - the world's tallest - on the border with Tibet, and Lumbini, the birthplace of Gautama Buddha, the founder of Buddhism. A monarchy for hundreds of years, Nepal was declared a republic in June 2008. Hinduism and Buddhism co-exist here peacefully. Mt. Everest, Pashupatinath, Lumbini, Boudhanath, Janakpur Dham, and Chitwan National Park are some of the many attractions."
+   ]
+  },
+  {
+   "id": 64,
+   "slug": "off-the-beaten-trails",
+   "name": "Off the Beaten Trails",
+   "parent": 35,
+   "path": "/destinations/nepal/off-the-beaten-trails/",
+   "description": [
+    "Quieter routes for trekkers who want fewer people on the trail, from the Khopra Ridge to high passes and remote base camps."
+   ]
+  },
+  {
+   "id": 57,
+   "slug": "tibet",
+   "name": "Tibet",
+   "parent": 0,
+   "path": "/destinations/tibet/",
+   "description": [
+    "Tibet lies north of Nepal, across the Himalaya. Our trips include overland travel and the Kailash Mansarovar Yatra, a pilgrimage to Mt. Kailash and Lake Mansarovar."
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": 85,
+   "slug": "bungee-jumping",
+   "name": "Bungee Jumping",
+   "parent": 0,
+   "path": "/activities/bungee-jumping/",
+   "description": [
+    "Take the leap of a lifetime with an exhilarating bungee jumping experience! Feel the adrenaline surge as you dive from breathtaking heights, surrounded by stunning natural scenery. Whether it's your first jump or you're a thrill-seeking pro, bungee jumping promises an unforgettable rush and a story to tell for years. With top-notch safety measures and expert guidance, all you need is courage and a sense of adventure. Are you ready to take the plunge?"
+   ]
+  },
+  {
+   "id": 65,
+   "slug": "camping-trekking",
+   "name": "Camping Trekking",
+   "parent": 0,
+   "path": "/activities/camping-trekking/",
+   "description": [
+    "Immerse yourself in the beauty of nature with our camping and trekking experiences! Explore scenic trails, majestic mountains, and hidden valleys as you journey through breathtaking landscapes. Whether you seek the serenity of starlit nights by the campfire or the thrill of conquering rugged terrains, our adventures are perfect for nature lovers and outdoor enthusiasts. With experienced guides and carefully curated routes, we ensure a safe, memorable, and enriching escape into the wild. Lace up your boots and embrace the call of the great outdoors!"
+   ]
+  },
+  {
+   "id": 22,
+   "slug": "city-tour",
+   "name": "City Tour",
+   "parent": 0,
+   "path": "/activities/city-tour/",
+   "description": [
+    "Discover the vibrant culture, history, and hidden gems of the city with our guided city tours! Explore iconic landmarks, bustling markets, and charming streets, while learning about the rich heritage and local traditions. Whether you're a first-time visitor or a local looking to rediscover your city, our tours offer a unique and insightful experience. With knowledgeable guides and carefully planned itineraries, you'll uncover the best the city has to offer. Join us for an unforgettable journey through the heart of the urban landscape!"
+   ]
+  },
+  {
+   "id": 28,
+   "slug": "hiking",
+   "name": "Hiking",
+   "parent": 0,
+   "path": "/activities/hiking/",
+   "description": [
+    "Embark on a memorable hiking adventure through picturesque trails and stunning landscapes! Whether you're trekking through lush forests, climbing rugged peaks, or exploring tranquil valleys, hiking offers a perfect way to connect with nature and challenge yourself. From easy walks to more demanding routes, there's a hike for every level of adventurer. Breathe in the fresh air, enjoy breathtaking views, and experience the joy of being in the great outdoors. Lace up your boots and get ready to hike your way to new discoveries!"
+   ]
+  },
+  {
+   "id": 87,
+   "slug": "hot-air-balloon",
+   "name": "Hot Air Balloon",
+   "parent": 0,
+   "path": "/activities/hot-air-balloon/",
+   "description": [
+    "Rise above it all with a serene hot air balloon adventure! Drift gently through the sky and take in panoramic views of stunning landscapes, from rolling hills to majestic mountains and vibrant valleys. Perfect for those seeking a magical and peaceful experience, hot air balloon rides offer a unique perspective and unforgettable memories. With expert pilots ensuring your safety and comfort, this is your chance to see the world from a whole new angle. Let your dreams take flight!"
+   ]
+  },
+  {
+   "id": 31,
+   "slug": "jungle-safari",
+   "name": "Jungle Safari",
+   "parent": 0,
+   "path": "/activities/jungle-safari/",
+   "description": [
+    "Step into the wild and embark on an exciting jungle safari adventure! Explore dense forests, vast grasslands, and riverbanks teeming with diverse wildlife. From spotting majestic tigers and graceful deer to birdwatching in pristine habitats, our safaris offer a unique opportunity to connect with nature. Whether on foot, by jeep, or by boat, you’ll be guided through stunning landscapes by expert naturalists who ensure your safety and an unforgettable experience. Immerse yourself in the thrill of the jungle and discover its secrets up close!"
+   ]
+  },
+  {
+   "id": 84,
+   "slug": "paragliding",
+   "name": "Paragliding",
+   "parent": 0,
+   "path": "/activities/paragliding/",
+   "description": [
+    "Soar through the skies and experience the ultimate thrill of paragliding! Feel the rush of adrenaline as you glide over breathtaking landscapes, taking in panoramic views of majestic mountains, lush valleys, and serene lakes. Perfect for adventure seekers, paragliding offers an unparalleled sense of freedom and awe. No matter your skill level, our professional guides ensure a safe and unforgettable journey. Fly high and make your dreams take flight!"
+   ]
+  },
+  {
+   "id": 36,
+   "slug": "peak-climbing",
+   "name": "Peak Climbing",
+   "parent": 0,
+   "path": "/activities/peak-climbing/",
+   "description": [
+    "Reach new heights with an unforgettable peak climbing adventure! Conquer towering mountains, navigate challenging terrains, and enjoy panoramic views that few get to experience. Whether you're an experienced climber or an enthusiastic beginner looking for a challenge, our expert guides will ensure a safe and rewarding journey to the summit. Experience the thrill of standing atop a peak and soaking in the stunning landscapes below. Get ready to push your limits and achieve something extraordinary with our peak climbing expeditions!"
+   ]
+  },
+  {
+   "id": 39,
+   "slug": "rafting",
+   "name": "Rafting",
+   "parent": 0,
+   "path": "/activities/rafting/",
+   "description": [
+    "Get ready for an exhilarating adventure on the water with our thrilling rafting experiences! Paddle through fast-moving rivers, navigating challenging rapids and stunning landscapes. Perfect for adrenaline junkies and nature lovers alike, rafting offers a unique blend of excitement and camaraderie as you work together to conquer the river’s twists and turns. Whether you're a beginner or an experienced rafter, our expert guides ensure safety while delivering an unforgettable ride. Grab your paddle and make a splash in this heart-racing adventure!"
+   ]
+  },
+  {
+   "id": 88,
+   "slug": "skydiving",
+   "name": "Skydiving",
+   "parent": 0,
+   "path": "/activities/skydiving/",
+   "description": [
+    "Experience the ultimate adrenaline rush with an exhilarating skydiving adventure! Freefall from breathtaking heights, feeling the pure thrill of the wind against you, before gliding gracefully under the canopy. Whether you're a first-timer or an experienced jumper, skydiving offers an unmatched sense of freedom and accomplishment. With professional instructors and top-tier safety measures, your leap into the sky will be as safe as it is unforgettable. Take the plunge and make memories that defy gravity!"
+   ]
+  },
+  {
+   "id": 90,
+   "slug": "thrilling-on-air",
+   "name": "Thrilling on air",
+   "parent": 0,
+   "path": "/activities/thrilling-on-air/",
+   "description": [
+    "Get ready for an adrenaline-packed adventure that takes you to new heights! From the heart-pounding excitement of skydiving and bungee jumping to the serene beauty of hot air balloon rides and ultralight flights, our aerial activities offer something for every thrill-seeker. Feel the rush of the wind, take in breathtaking views, and create unforgettable memories as you conquer the skies. With top-notch safety and expert guides, your next adventure awaits—so take the leap and soar!"
+   ]
+  },
+  {
+   "id": 43,
+   "slug": "trekking",
+   "name": "Trekking",
+   "parent": 0,
+   "path": "/activities/trekking/",
+   "description": [
+    "Nepal, home to the world's highest peaks and stunning landscapes, offers some of the most incredible trekking destinations on the planet. From the legendary Everest Base Camp trek to the serene Annapurna Circuit and the remote paths of the Langtang Valley, there is a trek for every adventurer. Whether you're looking for breathtaking views, cultural experiences, or challenging terrains, Nepal's diverse trekking routes promise unforgettable journeys. With expert guides and well-planned itineraries, embark on a trek that will take you through picturesque villages, lush forests, and towering mountain ranges. Explore the heart of the Himalayas and create memories that will last a lifetime!"
+   ]
+  },
+  {
+   "id": 89,
+   "slug": "ultralight",
+   "name": "Ultralight",
+   "parent": 0,
+   "path": "/activities/ultralight/",
+   "description": [
+    "Take to the skies in an ultralight aircraft and experience the thrill of flying like never before! Soar above stunning landscapes, from towering mountains to lush valleys, and enjoy breathtaking views that few get to witness. Perfect for adventurers and dreamers alike, ultralight flights offer a unique combination of excitement and serenity. With experienced pilots ensuring your safety, this unforgettable journey will leave you with memories to treasure forever. Fly closer to the clouds and feel the freedom of the open skies!"
+   ]
+  },
+  {
+   "id": 86,
+   "slug": "zipline",
+   "name": "Zipline",
+   "parent": 0,
+   "path": "/activities/zipline/",
+   "description": [
+    "Feel the wind rush past you as you glide through the air on an adrenaline-pumping zipline adventure! Suspended high above breathtaking landscapes, this thrilling ride combines excitement with awe-inspiring views. Perfect for adventure enthusiasts and nature lovers alike, ziplining offers a unique way to experience the beauty of your destination. With state-of-the-art safety measures and experienced guides, all you need to bring is your sense of adventure. Get ready to soar!"
+   ]
+  }
+ ],
+ "trip_types": [
+  {
+   "id": 19,
+   "slug": "budget-travel",
+   "name": "Budget Travel",
+   "parent": 0,
+   "path": "/trip-types/budget-travel/",
+   "description": []
+  },
+  {
+   "id": 21,
+   "slug": "child-friendly",
+   "name": "Child-friendly",
+   "parent": 0,
+   "path": "/trip-types/child-friendly/",
+   "description": []
+  },
+  {
+   "id": 23,
+   "slug": "cultural",
+   "name": "Cultural",
+   "parent": 0,
+   "path": "/trip-types/cultural/",
+   "description": []
+  },
+  {
+   "id": 25,
+   "slug": "dog-friendly",
+   "name": "Dog-friendly",
+   "parent": 0,
+   "path": "/trip-types/dog-friendly/",
+   "description": []
+  },
+  {
+   "id": 27,
+   "slug": "high-altitude",
+   "name": "High Altitude",
+   "parent": 0,
+   "path": "/trip-types/high-altitude/",
+   "description": []
+  },
+  {
+   "id": 29,
+   "slug": "home-stay",
+   "name": "Home Stay",
+   "parent": 0,
+   "path": "/trip-types/home-stay/",
+   "description": []
+  },
+  {
+   "id": 62,
+   "slug": "luxury-trip",
+   "name": "Luxury Trip",
+   "parent": 0,
+   "path": "/trip-types/luxury-trip/",
+   "description": []
+  },
+  {
+   "id": 34,
+   "slug": "nature-friendly",
+   "name": "Nature Friendly",
+   "parent": 0,
+   "path": "/trip-types/nature-friendly/",
+   "description": []
+  },
+  {
+   "id": 91,
+   "slug": "pilligram-trips",
+   "name": "Pilligram Trips",
+   "parent": 0,
+   "path": "/trip-types/pilligram-trips/",
+   "description": [
+    "Embark on a spiritual journey with our thoughtfully curated pilgrimage trips, where sacred sites and ancient temples come together to offer a profound connection to history, culture, and faith. Whether you're visiting the revered temples of Nepal, the holy shrines of India, or sacred landmarks in Bhutan, these trips offer a peaceful retreat and an opportunity for reflection and renewal. Guided by experienced spiritual leaders, these journeys allow you to immerse yourself in the rituals, traditions, and serene environments of these sacred destinations. Take a step towards spiritual enlightenment and discover the profound peace that comes with every pilgrimage."
+   ]
+  },
+  {
+   "id": 118,
+   "slug": "tour",
+   "name": "Tour",
+   "parent": 0,
+   "path": "/trip-types/tour/",
+   "description": []
+  },
+  {
+   "id": 121,
+   "slug": "upcoming-treks-nepal",
+   "name": "Upcoming Treks in Nepal 2026",
+   "parent": 27,
+   "path": "/trip-types/high-altitude/upcoming-treks-nepal/",
+   "description": [
+    "Treks planned for the coming season. Contact us for current departure dates and places."
+   ]
+  },
+  {
+   "id": 46,
+   "slug": "weekend-trips",
+   "name": "Weekend Trips",
+   "parent": 0,
+   "path": "/trip-types/weekend-trips/",
+   "description": []
+  }
+ ],
+ "difficulty": [
+  {
+   "id": 5,
+   "slug": "easy",
+   "name": "Easy",
+   "parent": 0,
+   "path": "/trip-difficulty/easy/",
+   "description": [
+    "The trip is easy and suitable for everyone, including children and older people. It does not require any skills in mountain climbing or traversing difficult terrain."
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "hard",
+   "name": "Hard",
+   "parent": 0,
+   "path": "/trip-difficulty/hard/",
+   "description": [
+    "Physical training before the trip should begin no later than 2 months before, as you will have a height of 3,000 meters above sea level and more. Hiking is from 6 km daily with an average pace that can be maintained for hours. It is important to have physical fitness & endurance. You will also need the right gear and clothes according to the weather."
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "medium",
+   "name": "Medium",
+   "parent": 0,
+   "path": "/trip-difficulty/medium/",
+   "description": [
+    "You need to have good physical condition and be in top form. You'll also require the right clothes for weather conditions and food items such as snacks or lunch breaks from your hiking adventure; water is essential too! This type of activity takes time, so ensure you're physically able to get enough rest before starting any trips."
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": 101,
+   "slug": "nepal",
+   "name": "Nepal",
+   "parent": 0,
+   "path": "/category/nepal/",
+   "description": []
+  },
+  {
+   "id": 107,
+   "slug": "nepal-tours",
+   "name": "Nepal Tours",
+   "parent": 0,
+   "path": "/category/nepal-tours/",
+   "description": []
+  },
+  {
+   "id": 104,
+   "slug": "nepal-trekking",
+   "name": "Nepal Trekking",
+   "parent": 0,
+   "path": "/category/nepal-trekking/",
+   "description": []
+  },
+  {
+   "id": 1,
+   "slug": "pokhara-bike-scooter-rental",
+   "name": "Bike and Scooter Rental in Pokhara",
+   "parent": 101,
+   "path": "/category/nepal/pokhara-bike-scooter-rental/",
+   "description": [],
+   "html": "<h2>Pokhara Ride &amp; Rental – Best Scooter and Motorbike Rental in Pokhara, Nepal</h2>\n<p>Pokhara is the adventure capital of Nepal, and the best way to explore this beautiful city is on two wheels. Pokhara Ride &amp; Rental, powered by Altitude Thrill Adventure Travel, offers reliable, affordable, and tourist-friendly scooter and motorbike rentals in Pokhara for travelers who want freedom, flexibility, and adventure.</p>\n<p>Whether you're riding along Phewa Lake, heading to the World Peace Pagoda, or planning an epic journey toward Sarangkot, Begnas Lake, or even Mustang, we have the perfect bike waiting for you.</p>\n<h2>Why Choose Pokhara Ride &amp; Rental?</h2>\n<p>When visitors search for “bike rental in Pokhara” or “scooter hire near Lakeside Pokhara,” they want three things: safety, fair prices, and easy service. That’s exactly what we provide.</p>\n<h3>✔ Wide Range of Vehicles</h3>\n<p>We offer well-maintained bikes suitable for every type of rider:</p>\n<ul>\n<li>Scooters in Pokhara – Easy to ride, fuel-efficient, perfect for city sightseeing</li>\n<li>Motorbike rental in Pokhara – Ideal for longer rides and mountain roads</li>\n<li>Royal Enfield rental in Pokhara – Best choice for Mustang, Manang &amp; adventure routes</li>\n</ul>\n<p>All vehicles are regularly serviced to ensure a smooth and safe ride.</p>\n<h2>Best Places to Visit by Scooter or Bike in Pokhara</h2>\n<p>Renting a bike gives you the freedom to explore beyond the usual tourist spots. Some top places you can easily reach with our Pokhara bike rental service include:</p>\n<ul>\n<li>🌅 Sarangkot Sunrise Viewpoint</li>\n<li>🕊 World Peace Pagoda (Shanti Stupa)</li>\n<li>🌊 Phewa Lake &amp; Lakeside Pokhara</li>\n<li>🕳 Gupteshwor Cave &amp; Davis Falls</li>\n<li>🌿 Begnas Lake &amp; Rupa Lake</li>\n</ul>\n<p>Tourists often search for “self drive in Pokhara” or “how to explore Pokhara cheaply” — renting a scooter is one of the most budget-friendly and fun options.</p>\n<h2>Perfect for Trekkers and Adventurers</h2>\n<p>Pokhara is the gateway to famous treks like Annapurna Base Camp, Poon Hill, Mardi Himal, and Annapurna Circuit. Many trekkers need transport before or after their trek.</p>\n<p>With Pokhara Ride &amp; Rental, you can:</p>\n<ul>\n<li>Ride to trailheads</li>\n<li>Explore Pokhara after your trek</li>\n<li>Travel to nearby villages and viewpoints</li>\n<li>Enjoy a rest day adventure on two wheels</li>\n</ul>\n<p>We are directly connected with Altitude Thrill Adventure Travel, so we understand the needs of trekkers and international travelers.</p>\n<h2>Easy Rental Process for Tourists</h2>\n<p>Looking for “tourist bike rental in Pokhara”? We make it simple:</p>\n<ol>\n<li>Show a valid driving license</li>\n<li>Choose your scooter or motorbike</li>\n<li>Get helmet and safety instructions</li>\n<li>Ride and enjoy Pokhara at your own pace</li>\n</ol>\n<p>We also provide route suggestions for popular rides around Pokhara Valley.</p>\n<h2>Affordable Rates with Honest Service</h2>\n<p>We believe in clear pricing with no hidden costs, which is why many travelers recommend us as a trusted bike rental company in Pokhara. Whether you need a scooter for a few hours or a Royal Enfield for a multi-day trip, we have flexible rental options.</p>\n<h2>Location Advantage – Near Lakeside Pokhara</h2>\n<p>Our service is ideal for travelers staying around Lakeside Pokhara, the main tourist area. If you search “bike rental near Lakeside” or “scooter rental in Pokhara Lakeside,” Pokhara Ride &amp; Rental is your go-to choice.</p>\n<p>Being part of Altitude Thrill Adventure Travel, we also help with:</p>\n<ul>\n<li>Trekking bookings</li>\n<li>Tour packages</li>\n<li>Adventure activities in Pokhara</li>\n</ul>\n<p>So you can plan your whole trip in one place.</p>\n<h2>Explore Pokhara Like a Local</h2>\n<p>Public transport doesn’t reach many scenic spots. Taxis can be expensive. But with a scooter or motorbike rental in Pokhara, you can stop anywhere for photos, explore hidden cafes, and enjoy the mountain views on your own schedule.</p>\n<p>That’s real freedom — and that’s what travel in Nepal should feel like.</p>\n<h2>Book Your Bike Rental in Pokhara Today</h2>\n<p>Ready to ride? Pokhara Ride &amp; Rental is here to make your Pokhara adventure easy and unforgettable. Whether you want a short lakeside ride or a long Himalayan road trip, we’ve got the perfect bike for you.</p>\n<p>Pokhara Ride &amp; Rental – Your trusted partner for scooter and motorbike rental in Pokhara, Nepal.\r\nPowered by Altitude Thrill Adventure Travel</p>"
+  },
+  {
+   "id": 105,
+   "slug": "tibet",
+   "name": "Tibet",
+   "parent": 0,
+   "path": "/category/tibet/",
+   "description": []
+  },
+  {
+   "id": 106,
+   "slug": "tibet-tours",
+   "name": "Tibet Tours",
+   "parent": 0,
+   "path": "/category/tibet-tours/",
+   "description": []
+  }
+ ]
+}

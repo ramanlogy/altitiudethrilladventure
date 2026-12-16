@@ -1,0 +1,133 @@
+{
+ "slug": "royal-trek",
+ "title": "Royal Trek",
+ "seoTitle": "Royal Trek in Nepal | Altitude Thrill",
+ "seoDescription": "Experience the Royal Trek in Nepal through peaceful Himalayan trails, traditional villages and stunning views of the Annapurna range with experienced local…",
+ "code": "MHT",
+ "days": 9,
+ "nights": 0,
+ "price": 750,
+ "salePrice": null,
+ "minPax": null,
+ "maxPax": null,
+ "featured": true,
+ "destination": [
+  "nepal",
+  "annapurna-region"
+ ],
+ "activities": [
+  "trekking"
+ ],
+ "tripTypes": [
+  "nature-friendly"
+ ],
+ "difficulty": [
+  "medium"
+ ],
+ "modified": "2026-09-08",
+ "image": "2025-01-royal-trek",
+ "imageAlt": "Royal Trek",
+ "gallery": [
+  {
+   "k": "2024-02-view-from-mardi-himal-base-camp",
+   "alt": "Macchapuchhre himal from the base camp"
+  },
+  {
+   "k": "2024-02-mardi-base-camp-sign-board",
+   "alt": "Macchapuchhre Base Camp Sign Board"
+  }
+ ],
+ "map": null,
+ "highlights": [
+  "Annapurna Region, Nepal.",
+  "Enjoy stunning views of Machhapuchhre, Annapurna, and Lamjung Himal.",
+  "Named after Prince Charles and his entourage, who explored the route in 1981.",
+  "Short and easy trek with gentle uphill and downhill sections, following ridges and valleys.",
+  "Explore Gurung villages and experience the unchanged lifestyles of local residents.",
+  "Scenic Begnas Lake, located about 30 km west of Pokhara.",
+  "Includes a visit to UNESCO World Heritage sites in Kathmandu before starting the trek."
+ ],
+ "intro": "",
+ "overview": "<p><strong>Royal Trek</strong> is the simplest, shortest, and most persuasive trekking trail in the Annapurna Region. The Royal Trek takes us to a Gurung village, offering a wonderful view of Machhapuchhre, Annapurna, and Lamjung Himal. The trek gained its name because Prince Charles and his entourage explored the route in 1981, shortly before he married Princess Diana.</p><p>The <strong>Royal Trek</strong> leads you through an easy route with only a few uphill and downhill hikes, following ridges and valleys. On this trek, the lifestyles of the residents have remained unchanged for thousands of years. The <strong>Annapurna Royal Trek</strong> ends at the picturesque Begnas Lake, which lies around 30 km west of Pokhara city.</p><p>We begin our 9-day pleasure trip in Kathmandu with visits to UNESCO World Heritage sites before heading to one of the shortest treks that follows a shrub-like path along the foothills of the Annapurna, north of the Pokhara valley: the <strong>Royal Trek</strong>.</p><p><strong>Altitude Thrill Adventure Travel</strong> is always ready to make your trip to the Annapurna Royal Trek wonderful and memorable.</p>",
+ "itinerary": [
+  {
+   "title": "Arrival in Kathmandu (1,345m) at Tribhuvan International Airport (TIA)",
+   "content": "<p>Upon your arrival at Tribhuvan International Airport, we offer a pick-up facility from the airport and manage your stay at the most comfortable hotel in the city. You will get to meet the team of trekkers, and together we prepare for the trek. Overnight stay in Kathmandu.</p>"
+  },
+  {
+   "title": "Sightseeing around Kathmandu (1,350m)",
+   "content": "<p>Today will be an exhilarating day where you will be introduced to some of the most revered Hindu and Buddhist religious sites, all of which are listed as UNESCO World Heritage sites. You'll explore the mysticism surrounding the Pashupatinath temple, Boudhanath stupa, Patan Durbar Square, and Swayambhunath stupa. Overnight stay in Kathmandu.</p>"
+  },
+  {
+   "title": "Drive from Kathmandu to Pokhara (900m)",
+   "content": "<p>We will drive to Pokhara by tourist bus, which will take around 7-8 hours. Pokhara offers magnificent views of Dhaulagiri, Manaslu, the five peaks of Annapurna, Machhapuchhare, and others. Pokhara is also known for its numerous lakes (referred to as 'Tal' in Nepal), where you can enjoy boating, fishing, and swimming. Overnight stay in Pokhara.</p>"
+  },
+  {
+   "title": "Drive from Pokhara to Bijayapur, then trek to Kalikasthan (1,370m)",
+   "content": "<p>After beginning our trek, we will walk for about an hour through flat paddy fields and across a river. Once we cross the river, the trail starts to ascend toward Kalikasthan. After reaching Kalikasthan, we will rest and explore the surrounding area. Overnight stay in Kalikasthan.</p>"
+  },
+  {
+   "title": "Trek from Kalikasthan to Syaklung (1,760m)",
+   "content": "<p>Today's trekking trail takes us along a ridge that offers magnificent views of Lamjung Himal and the Annapurna Mountain range. Along the way, we will explore traditional villages and immerse ourselves in the local culture, all while walking through beautiful rhododendron forests. Overnight stay in Syaklung.</p>"
+  },
+  {
+   "title": "Trek from Syaklung to Chisopani (1,550m)",
+   "content": "<p>We start our trek early in the morning and pass through an ethnic Gurung village where we can explore the local lifestyle. The trail continues through areas rich in biodiversity, with rhododendron and pine trees all around. After a descent of 400m and an ascent of 600m, we arrive at Chisapani, which offers stunning views of the Himalayas, including Dhaulagiri and Annapurna. Overnight stay in Chisopani.</p>"
+  },
+  {
+   "title": "Trek from Chisopani to Begnas Lake and drive to Pokhara (900m)",
+   "content": "<p>After breakfast, we trek downhill to Rupa Lake, then follow a trail that passes through scenic nature. We enjoy the natural beauty of the Begnas area before a short 12km drive back to Pokhara. In the evening, we'll spend time exploring the lakeside area of Pokhara. Overnight stay in Pokhara.</p>"
+  },
+  {
+   "title": "Drive from Pokhara to Kathmandu (1,350m)",
+   "content": "<p>After breakfast, we drive eastward towards the capital city. After a 7-8 hour drive along the Prithvi Highway, we will reach Kathmandu. You will be transferred to your hotel, where you can freshen up and rest. In the evening, there will be a farewell dinner (Nepali Food) to celebrate the successful completion of our journey. Overnight stay in Kathmandu.</p>"
+  },
+  {
+   "title": "Final Departure",
+   "content": "<p>Your wonderful adventure in Nepal comes to an end today. We wish you all the best. A representative from Altitude Thrill Adventure Travel will take you to the airport approximately 3 hours before your scheduled flight.</p>"
+  }
+ ],
+ "includes": [
+  "Pick up and drop off from and to the International airport.",
+  "3-night hotel in Kathmandu (first two nights and last one night).",
+  "2 nights hotel in Pokhara.",
+  "Annapurna Conservation Park permits.",
+  "TIMS Card (Trekkers Information Management System).",
+  "One porter for each two people.",
+  "Accommodation in tea houses twin sharing (private room/ Shared bathroom).",
+  "3 Meals a day – breakfast, lunch, Dinner during the trek (Anything from the menu).",
+  "All land transportation by bus / van / car.",
+  "Sightseeing tour car A/C with driver.",
+  "Farewell dinner at Nepalese cultural restaurant after the trek in Kathmandu.",
+  "All taxes and Company service charges."
+ ],
+ "excludes": [
+  "Nepal Visa fee (bring accurate USD cash and two passport size photographs).",
+  "International airfare to and from Kathmandu.",
+  "Lunch and Dinner in Kathmandu.",
+  "Monument sites entrance fees while sightseeing in Kathmandu.",
+  "Excess baggage charges.",
+  "Extra night accommodation in Kathmandu because of early arrival, late departure, and earlier return from the mountain (due to any reason) than the scheduled itinerary.",
+  "Travel and rescue insurance.",
+  "Personal expenses (phone calls, internet / Wi-Fi, laundry, bar bills - tea/coffee, hot chocolate, juice, beer, battery recharge, extra porters, bottled or boiled water, shower etc.).",
+  "Tips for guides and porters (Tipping is expected, but not compulsory)."
+ ],
+ "faqs": [
+  {
+   "q": "What is the best time for the Royal Trek?",
+   "a": "<p>Spring (March-May) and Autumn (September-November) are the best times for the Royal Trek. In spring, the hills are lush and vibrant with blooming rhododendrons, while autumn offers clear skies, minimal rain, and breathtaking views of the landscapes and Himalayas.</p>"
+  },
+  {
+   "q": "Is the Royal Trek possible with children?",
+   "a": "<p>Yes, the Royal Trek is one of the easiest and shortest treks, making it suitable for children. The trails are not physically demanding, and the risk of altitude sickness is minimal. The trek offers beautiful views of the Himalayas, wildlife, lush forests, and blooming rhododendrons, making it a delightful experience for curious children.</p>"
+  },
+  {
+   "q": "What about food and accommodations on the Royal Trek?",
+   "a": "<p>On the Royal Trek, visitors can enjoy local Nepali cuisine and stay in homestays or tea houses. The accommodation offers a close-up view of typical Nepali houses. Both food and accommodation expenses are included in the trek package and are pre-arranged by the guides for convenience.</p>"
+  },
+  {
+   "q": "What type of culture will I experience on the Royal Trek?",
+   "a": "<p>The Royal Trek passes through areas predominantly inhabited by the Gurung people, where you’ll experience their rich culture, traditions, and warm hospitality. Many of the locals still follow ancient customs, offering you a glimpse into the historical and cultural heritage of the Gurung community.</p>"
+  }
+ ]
+}

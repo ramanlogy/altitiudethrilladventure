@@ -1,0 +1,84 @@
+{
+ "slug": "kathmandu-day-trip",
+ "title": "Kathmandu Day Tour",
+ "seoTitle": "Kathmandu Day Tour | Altitude Thrill",
+ "seoDescription": "One-day guided tour of Kathmandu with Altitude Thrill Adventure Travel: temples, stupas and old city squares. See the plan, what is included and the price.",
+ "code": "NAT",
+ "days": 1,
+ "nights": 0,
+ "price": 80,
+ "salePrice": null,
+ "minPax": null,
+ "maxPax": null,
+ "featured": true,
+ "destination": [
+  "nepal"
+ ],
+ "activities": [
+  "city-tour",
+  "jungle-safari",
+  "rafting"
+ ],
+ "tripTypes": [
+  "tour"
+ ],
+ "difficulty": [
+  "easy"
+ ],
+ "modified": "2025-09-25",
+ "image": "2024-12-screenshot-2024-12-06-163525",
+ "imageAlt": "Kathmandu Day Tour",
+ "gallery": [],
+ "map": null,
+ "highlights": [],
+ "intro": "",
+ "overview": "<p>Embark on an extraordinary journey through the heart of Kathmandu’s cultural and natural wonders with Altitude Thrill Adventure Travel’s meticulously designed day tours.</p><p>Immerse yourself in the vibrant tapestry of Nepal’s capital as our expert guides lead you through seven <strong>UNESCO World Heritage Sites</strong>, treating you to a breathtaking Everest scenic flight and elevating your senses with a cable car ride to Chandragiri Hill.</p><p>Uncover the rich heritage of Kathmandu at iconic locations like Kathmandu Durbar Square and Pashupatinath Temple, while our comfortable travel ensures a seamless experience.</p><p>Customize your adventure with a full day of exploration, from ancient temples to bustling markets. With warm hospitality and personalized packages, Altitude Thrill Adventure Travel guarantees an unforgettable day of discovery, promising stunning vistas, fascinating stories, and cherished memories. Book your <strong>adventure now and let the exploration begin!</strong></p>",
+ "itinerary": [
+  {
+   "title": "Arrive at Kathmandu International Airport",
+   "content": "<p>As you land in Nepal, our team representative will be there to pick you up. They’ll take you to a hotel where detailed trip planning will be discussed with you. Rest in the hotel and enjoy your meal.</p>"
+  }
+ ],
+ "includes": [
+  "Pick up and drop at the hotel by private/tourist bus.",
+  "Two-night stay at the 3-star hotel including breakfasts, (private room can be organized as per requests on added costs by the clients)",
+  "Permits and fees for temples, parks, monasteries, and cultural sites are included too.",
+  "Friendly and trusted city guide in Kathmandu",
+  "Fees and taxes.",
+  "Road Maps and assistance guide for clients."
+ ],
+ "excludes": [
+  "Meal wish list except for breakfast, lunch, and dinner.",
+  "Personal expenses, altered schedule for personal reasons."
+ ],
+ "faqs": [
+  {
+   "q": "What activities are included in a Nepal Adventure Tour?",
+   "a": "<p>A Nepal Adventure Tour typically includes thrilling activities such as trekking (e.g., Everest Base Camp, Annapurna Circuit), wildlife safaris in Chitwan or Bardia National Parks, white-water rafting, UNESCO World Heritage sites including Pashupatinath Temple, Bhaktapur Darbar Square, etc.</p>"
+  },
+  {
+   "q": "How long is a typical Nepal Adventure Tour?",
+   "a": "<p>The duration of a Nepal Adventure Tour range from 7 to 11 days. However, customized tours can be shorter or longer based on your preferences and the specific adventures you wish to experience.</p>"
+  },
+  {
+   "q": "What is the best time to go on a Nepal Adventure Tour?",
+   "a": "<p>The best times for a Nepal Adventure Tour are spring (March to May) and autumn (September to November). These periods offer favorable weather conditions, clear skies, and moderate temperatures, making them ideal for trekking and other outdoor activities.</p>"
+  },
+  {
+   "q": "Do I need special permits for a Nepal Adventure Tour?",
+   "a": "<p>Yes, you may need special permits depending on the activities and regions you plan to visit. For trekking in areas like the Everest or Annapurna regions, you will require permits such as the TIMS (Trekkers' Information Management System) card and national park permits. For certain adventure activities, additional permits or licenses may be required.</p>"
+  },
+  {
+   "q": "How much does a Nepal Adventure Tour cost?",
+   "a": "<p>The cost of a Nepal Adventure Tour varies widely based on the duration, activities included, and level of service. An introductory adventure tour may cost between $1,000 and $3,000 per person. Customized tours with high-end services or extended activities can be more expensive.</p>"
+  },
+  {
+   "q": "What kind of accommodation is available during a Nepal Adventure Tour?",
+   "a": "<p>During a Nepal Adventure Tour, accommodations range from basic teahouses and lodges to luxury hotels and resorts. The type of accommodation will depend on your chosen activities and destinations. Basic lodges are typical in remote trekking areas, while a wide range of hotels is available in major cities like Kathmandu and Pokhara.</p>"
+  },
+  {
+   "q": "Is it necessary to hire a guide for a Nepal Adventure Tour?",
+   "a": "<p>While hiring a guide is optional, having a professional guide can enhance your experience, especially for remote trekking or adventure activities. Guides provide valuable local knowledge, ensure your safety, and help with navigation and logistics.</p>"
+  }
+ ]
+}

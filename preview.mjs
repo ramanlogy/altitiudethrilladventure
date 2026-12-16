@@ -1,0 +1,5 @@
+// Local preview: `node preview.mjs` then open http://localhost:4173
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import zlib from 'node:zlib';
+const D=path.join(path.dirname(new URL(import.meta.url).pathname.replace(/%20/g,' ')),'dist'),T={'.html':'text/html; charset=utf-8','.js':'application/javascript','.webp':'image/webp','.svg':'image/svg+xml','.woff2':'font/woff2','.xml':'application/xml','.txt':'text/plain','.png':'image/png','.ico':'image/x-icon'};
+http.createServer((q,r)=>{let p=path.join(D,path.normalize(decodeURI(q.url.split('?')[0])));if(fs.existsSync(p)&&fs.statSync(p).isDirectory())p+='/index.html';let c=200;if(!p.startsWith(D)||!fs.existsSync(p)){p=D+'/404.html';c=404}
+const e=path.extname(p),h={'Content-Type':T[e]||'application/octet-stream','Cache-Control':/webp|woff2/.test(e)?'public, max-age=31536000, immutable':'no-cache'};let b=fs.readFileSync(p);if(/html|js|svg|xml/.test(e)){b=zlib.gzipSync(b);h['Content-Encoding']='gzip'}r.writeHead(c,h);r.end(b)}).listen(4173,'127.0.0.1',()=>console.log('http://localhost:4173'));
