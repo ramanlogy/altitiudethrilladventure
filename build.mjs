@@ -175,7 +175,7 @@ const activityBoxes=()=>rail('Activities we offer','activity',S.activityBoxes.ma
 const sec=(h,l,u,n,c)=>`<section class="w sec"><div class="sh"><h2>${h}</h2>${u?`<a href="${u}">${n}</a>`:''}</div>${l?`<p class="sl">${l}</p>`:''}${c}</section>`;
 out('/',{title:S.homeTitle,desc:S.homeDescription,image:S.heroImage,ld:[{'@type':'WebSite','@id':S.url+'/#web',name:S.name,url:S.url+'/',publisher:{'@id':S.url+'/#org'}}],mod:trips.map(t=>t.modified).sort().at(-1),
 main:`<div class="hero">${img(S.heroImage,'Two trekkers below the Annapurna range on the Annapurna Circuit, Nepal',{eager:true})}<div class="w"><h1>Unfold your journey among the peaks</h1><p>Treks, climbs and adventure tours across Nepal, planned by a local team in Lakeside, Pokhara.</p><form action="/trip/" role="search" class="hs"><label class="vh" for="q">Search trips</label><input id="q" type="search" name="q" placeholder="Try Everest, Mardi or paragliding"><button class="btn">Find a trip</button></form></div></div>`+
-slider('Popular treks',pick('popular'))+
+slider('Top guided trips in Nepal',pick('popular'),undefined,{lead:'Annapurna, Everest and more.'})+
 activityBoxes()+
 regions()+
 `<div class="band">${slider('Short treks',pick('short'),'<a class="btn ol" href="/trip/?d=5-9">All trips of 5 to 9 days</a>',{lead:'Five to eight days on the trail.'})}</div>`+
