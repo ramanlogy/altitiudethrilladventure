@@ -24,5 +24,11 @@
  "homeDescription": "Trek Everest, Annapurna, Manaslu and Langtang with a local team based in Lakeside, Pokhara. Compare itineraries, altitude and prices, then plan your trip.",
  "popular": ["annapurna-base-camp-trek","everest-base-camp-trek","manaslu-circuit-trekking","annapurna-circuit-trek","upper-mustang-trek","langtang-valley-trek","mardi-himal-trek","everest-three-passes-trek"],
  "short": ["annapurna-base-camp-trek-6-days-difficulty-distance-walking-hours","ghorepani-poon-hill-trek-from-pokhara","khopra-ridge-trek-2","everest-view-trek"],
- "thrills": ["pokhara-paragliding-adventure","kushma-bungee-jump-the-ultimate-thrill-in-nepal","ultralight-flight-in-pokhara-nepal-a-thrilling-aerial-adventure","pokhara-hot-air-balloon-adventure"]
+ "thrills": ["pokhara-paragliding-adventure","kushma-bungee-jump-the-ultimate-thrill-in-nepal","ultralight-flight-in-pokhara-nepal-a-thrilling-aerial-adventure","pokhara-hot-air-balloon-adventure"],
+ "activityBoxes": [
+  {"activity": "trekking", "label": "Trekking in Nepal", "image": "2022-03-annapurna-circuit-hike", "alt": "Trekker on the Annapurna Circuit with snowy peaks behind"},
+  {"activity": "city-tour", "label": "City Tour", "image": "2022-03-basantapur", "alt": "Temples at Basantapur Durbar Square in Kathmandu"},
+  {"activity": "peak-climbing", "label": "Peak Climbing", "image": "2024-08-mera-peak-summit", "alt": "Climber walking up the snow on Mera Peak"},
+  {"activity": "paragliding", "label": "Paragliding", "image": "2024-12-screenshot-2024-12-06-132143", "alt": "Tandem paragliding flight over Pokhara"}
+ ]
 }

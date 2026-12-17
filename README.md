@@ -9,8 +9,8 @@ A fast static website. It needs Node.js 18 or newer and no other packages.
 ## Change something
 - Trip text, price, itinerary, FAQs: `content/trips/<trip>.json`
 - Blog posts: `content/posts/`, other pages: `content/pages/`
-- Traveller reviews: `content/reviews.json`. Only real reviews. Each one is `{"text":"","highlight":"words copied from text","name":"","date":"","trip":"","source":"TripAdvisor"}`. The moving strip appears when the file has reviews
-- Phone, email, popular treks, Google Analytics ID: `content/site.json`
+- Traveller reviews: `content/reviews.json`. Only real reviews, copied word for word. Each one is `{"name":"","text":"","source":"Google","trip":"","tripSlug":"","photo":"","photoAlt":"","avatar":""}`. `source` shows as "Google review"; `tripSlug` links the trip; `photo` and `avatar` are image keys (optional, initials show without an avatar). The trail photos under the reviews are `trail-1` to `trail-7` in build.mjs
+- Phone, email, popular treks, "Activities we offer" boxes, Google Analytics ID: `content/site.json`
 - Design: `src/style.css`. Page layouts: `build.mjs`
 
 Run `node build.mjs` and `node check.mjs` after every change, then upload `dist/`.
