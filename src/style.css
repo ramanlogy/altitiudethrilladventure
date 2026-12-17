@@ -18,6 +18,9 @@ ul,ol,dl,dd,p,figure{margin:0}ul,ol{padding:0}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 1rem/1.2 PS,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s var(--ease),transform .2s var(--ease)}
 .btn:hover{background:var(--acc)}.btn:active,.wab:active,.pb button:active,.rp:active{transform:scale(.96)}
+/* arrow on every link button; slides right on hover and keyboard focus */
+a.btn:after{content:"";flex:none;width:18px;height:18px;margin:0 -4px 0 10px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .25s var(--ease)}
+a.btn:is(:hover,:focus-visible):after{transform:translateX(5px)}
 .btn.ol{background:var(--fill);color:var(--acc)}.btn.ol:hover{background:#dedee3}.band .btn.ol{background:#fff}
 .lnk{min-height:44px;background:none;border:0;padding:8px 0;color:var(--acc);font:500 1rem PS,sans-serif;cursor:pointer}.lnk:hover{text-decoration:underline}
 .row{display:flex;flex-wrap:wrap;gap:12px}
