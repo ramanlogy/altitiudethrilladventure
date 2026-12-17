@@ -189,3 +189,5 @@ label{font-weight:500;font-size:.92rem}label :is(input,select,textarea){display:
 .gal{gap:8px}.alt{padding:16px 12px 14px}.alt svg{overflow:visible}.alt .t{font-size:22px}.alt .p{font-size:30px}
 .flogo{grid-column:auto}.flogo .lg{width:124px}.fq{grid-template-columns:1fr 1fr;column-gap:20px}.fl{margin-left:0;width:100%}.ftop ul{gap:4px}.ftop li a{display:inline-block;padding-block:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.pan{animation:none}}
+/* same condensed capital titles as trip cards on region, activity and menu photo cards */
+:is(.tile :is(h2,h3),.ao h3,.pn){font-family:OS,PS,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
