@@ -143,16 +143,6 @@
    ]
   },
   {
-   "id": 65,
-   "slug": "camping-trekking",
-   "name": "Camping Trekking",
-   "parent": 0,
-   "path": "/activities/camping-trekking/",
-   "description": [
-    "Immerse yourself in the beauty of nature with our camping and trekking experiences! Explore scenic trails, majestic mountains, and hidden valleys as you journey through breathtaking landscapes. Whether you seek the serenity of starlit nights by the campfire or the thrill of conquering rugged terrains, our adventures are perfect for nature lovers and outdoor enthusiasts. With experienced guides and carefully curated routes, we ensure a safe, memorable, and enriching escape into the wild. Lace up your boots and embrace the call of the great outdoors!"
-   ]
-  },
-  {
    "id": 22,
    "slug": "city-tour",
    "name": "City Tour",

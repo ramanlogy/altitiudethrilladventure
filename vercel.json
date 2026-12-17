@@ -6,6 +6,11 @@
  "trailingSlash": true,
  "redirects": [
   {
+   "source": "/destinations/india{/}?",
+   "destination": "/destination/",
+   "statusCode": 301
+  },
+  {
    "source": "/activities/skydiving{/}?",
    "destination": "/activities/",
    "statusCode": 301
@@ -73,6 +78,21 @@
   {
    "source": "/ebc-heli-tour{/}?",
    "destination": "/trip/everest-base-camp-trek-with-helicopter-return/",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip/india-tours{/}?",
+   "destination": "/destination/",
+   "statusCode": 301
+  },
+  {
+   "source": "/trip/india-trekking{/}?",
+   "destination": "/destination/",
+   "statusCode": 301
+  },
+  {
+   "source": "/activities/camping-trekking{/}?",
+   "destination": "/activities/",
    "statusCode": 301
   },
   {

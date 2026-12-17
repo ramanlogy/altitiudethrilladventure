@@ -29,6 +29,13 @@
   {"activity": "trekking", "label": "Trekking in Nepal", "image": "2022-03-annapurna-circuit-hike", "alt": "Trekker on the Annapurna Circuit with snowy peaks behind"},
   {"activity": "city-tour", "label": "City Tour", "image": "2022-03-basantapur", "alt": "Temples at Basantapur Durbar Square in Kathmandu"},
   {"activity": "peak-climbing", "label": "Peak Climbing", "image": "2024-08-mera-peak-summit", "alt": "Climber walking up the snow on Mera Peak"},
-  {"activity": "paragliding", "label": "Paragliding", "image": "2024-12-screenshot-2024-12-06-132143", "alt": "Tandem paragliding flight over Pokhara"}
+  {"activity": "paragliding", "label": "Paragliding", "image": "2024-12-screenshot-2024-12-06-132143", "alt": "Tandem paragliding flight over Pokhara"},
+  {"activity": "hiking", "label": "Hiking", "image": "2022-11-hiking-1", "alt": "Two hikers with backpacks on a mountain trail"},
+  {"activity": "jungle-safari", "label": "Jungle Safari", "image": "2024-03-chitwan-jungle-safari", "alt": "A rhino in tall grass with elephants behind"},
+  {"activity": "rafting", "label": "Rafting", "image": "2022-11-rafting-1", "alt": "A group paddling a raft on a calm river"},
+  {"activity": "zipline", "label": "Zipline", "image": "2024-12-screenshot-2024-12-06-133049", "alt": "A rider setting off on a zipline from a platform"},
+  {"activity": "bungee-jumping", "label": "Bungee Jumping", "image": "2024-12-screenshot-2024-12-06-132741", "alt": "A jumper diving forward on a bungee cord above a green valley"},
+  {"activity": "hot-air-balloon", "label": "Hot Air Balloon", "image": "2024-12-pexels-petra-reid-419907087-16015525-scaled", "alt": "Colourful hot air balloons in a blue sky"},
+  {"activity": "ultralight", "label": "Ultralight Flight", "image": "2024-12-pexels-doubleseven-1563564-scaled", "alt": "An ultralight aircraft flying in a blue sky"}
  ]
 }
