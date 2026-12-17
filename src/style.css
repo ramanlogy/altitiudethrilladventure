@@ -65,7 +65,7 @@ a.btn:is(:hover,:focus-visible):after{transform:translateX(5px)}
 .ao h3{padding:17px 20px;border-radius:var(--r);background:var(--ice);font-size:1.06rem;transition:color .2s}
 
 /* why trek with us */
-.wi{max-width:44em}.wi h2{margin-bottom:14px}.why ul{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:44px;list-style:none}.why li svg{width:64px;height:64px;margin-bottom:16px;fill:none;stroke:var(--navy);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.wm{margin-top:40px}
+.why ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;list-style:none}.why li svg{width:64px;height:64px;margin-bottom:16px;fill:none;stroke:var(--navy);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.wm{margin-top:40px}
 .as ul{display:flex;flex-wrap:wrap;gap:20px 44px;list-style:none}.as img{width:96px;height:80px;object-fit:contain}
 
 /* page heads */
@@ -98,12 +98,13 @@ label{font-weight:500;font-size:.92rem}label :is(input,select,textarea){display:
 .flt{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:16px}#count{margin:20px 0;color:var(--mut)}
 .nar{max-width:820px}.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,320px));gap:28px}.per h2{font-size:1.35rem;margin-top:14px}a.per{text-decoration:none;color:var(--ink)}.per img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:var(--r)}.bio{display:grid;grid-template-columns:340px minmax(0,720px);gap:48px;align-items:start}.bio>img{border-radius:var(--r)}
 
-/* logo: one mask file, coloured here */
-.lg{display:block;width:60px;aspect-ratio:400/387;background:#0048a8;-webkit-mask:url(/logo-mask.webp) center/contain no-repeat;mask:url(/logo-mask.webp) center/contain no-repeat}
+/* logo: full-colour image (382x103), sized by height; white on the dark footer */
+.logo{display:block;flex:none}.lg{display:block;height:52px;width:auto;max-width:none}
+@media(max-width:1080px){.hd .lg{height:46px}}@media(max-width:400px){.hd .lg,.nh1 .lg{height:40px}}
 
 /* footer */
-.ft{background:var(--deep);color:#b9c4d8;margin-top:clamp(52px,7vw,96px);font-size:.92rem}.ft a{color:#b9c4d8;text-decoration:none}.ft a:hover{color:#fff;text-decoration:underline}.ft .lg{background:#fff}.ft :focus-visible{outline-color:#fff}.ft ul{list-style:none}
-.ftop{display:grid;grid-template-columns:1.1fr 1fr 1.7fr;gap:48px;align-items:start;padding-block:60px 46px}.flogo .lg{width:150px}.ftop ul{display:grid;gap:11px;align-content:start}.fh{font-size:1rem;font-weight:600;color:#fff;margin-bottom:16px}.fq{display:grid;grid-template-columns:1.2fr 1fr;column-gap:30px}.fq .fh{grid-column:1/-1}
+.ft{background:var(--deep);color:#b9c4d8;margin-top:clamp(52px,7vw,96px);font-size:.92rem}.ft a{color:#b9c4d8;text-decoration:none}.ft a:hover{color:#fff;text-decoration:underline}.ft .lg{filter:brightness(0) invert(1)}.ft :focus-visible{outline-color:#fff}.ft ul{list-style:none}
+.ftop{display:grid;grid-template-columns:1.1fr 1fr 1.7fr;gap:48px;align-items:start;padding-block:60px 46px}.flogo .lg{height:auto;width:230px}.ftop ul{display:grid;gap:11px;align-content:start}.fh{font-size:1rem;font-weight:600;color:#fff;margin-bottom:16px}.fq{display:grid;grid-template-columns:1.2fr 1fr;column-gap:30px}.fq .fh{grid-column:1/-1}
 .fbot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px;border-top:1px solid #ffffff26;padding-block:18px 26px;font-size:.85rem}.fl{display:flex;flex-wrap:wrap;gap:6px 30px;margin-left:auto}
 .soc{display:flex;gap:6px;margin-left:-10px;list-style:none}.soc a{display:grid;place-items:center;width:44px;height:44px}.soc svg{width:24px;height:24px;fill:var(--navy);transition:fill .2s}.soc a:hover svg{fill:var(--red)}.ft .soc svg{fill:#fff}.ft .soc a:hover svg{fill:#ff6b5e}
 
@@ -186,12 +187,10 @@ label{font-weight:500;font-size:.92rem}label :is(input,select,textarea){display:
 .hs{flex-direction:column;gap:10px;padding:0;background:none}.hs input{flex:none;min-height:52px;background:#fff}.hs .btn{min-height:52px}
 .tile{min-height:170px;padding:16px}.tile :is(h2,h3){font-size:1.16rem}
 .ao h3{padding:13px 15px;font-size:1rem}.ps.ao .pr{--n:1.6}.ps.trs .pr{--n:1.4}.tp{height:300px}
-.why ul{grid-template-columns:1fr;gap:28px;margin-top:30px}.why li{display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center}.why li svg{width:48px;height:48px;margin:0}
+.why ul{grid-template-columns:1fr;gap:28px}.why li{display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center}.why li svg{width:48px;height:48px;margin:0}
 .facts{grid-template-columns:1fr 1fr}.days summary,.nod{flex-wrap:nowrap;gap:10px}.dn{min-width:50px}
 .gal{gap:8px}.alt{padding:16px 12px 14px}.alt svg{overflow:visible}.alt .t{font-size:22px}.alt .p{font-size:30px}
-.flogo{grid-column:auto}.flogo .lg{width:124px}.fq{grid-template-columns:1fr 1fr;column-gap:20px}.fl{margin-left:0;width:100%}.ftop ul{gap:4px}.ftop li a{display:inline-block;padding-block:7px}}
+.flogo{grid-column:auto}.flogo .lg{width:200px}.fq{grid-template-columns:1fr 1fr;column-gap:20px}.fl{margin-left:0;width:100%}.ftop ul{gap:4px}.ftop li a{display:inline-block;padding-block:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.pan{animation:none}}
 /* same condensed capital titles as trip cards on region, activity and menu photo cards */
 :is(.tile :is(h2,h3),.ao h3,.pn){font-family:OS,PS,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
-/* laptops and wider: "Why Trek Nepal" heading on one line */
-@media(min-width:1081px){.why .wi{max-width:none}.why .wi h2{white-space:nowrap}}
