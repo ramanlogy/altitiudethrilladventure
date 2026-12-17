@@ -149,9 +149,9 @@ const TRAIL=[['trail-1','Three trekkers on the Tilicho Lake trek'],['trail-2','T
 function reviews(){
   const ini=n=>n.split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
   const one=r=>`<div class="rvc">${r.photo?img(r.photo,r.photoAlt||'Photo from '+r.name,{sizes:'(min-width:1081px) 380px, (min-width:600px) 46vw, 80vw'}):''}<div class="rb"><svg class="rq" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V14C0 6 4 1 12 0l1 4C8 5 6 8 6 12h6v12zm18 0V14c0-8 4-13 12-14l1 4c-5 1-7 4-7 8h6v12z"/></svg><blockquote><p class="rx">${esc(r.text).replace(/\n+/g,'<br>')}</p></blockquote><button class="rmo" type="button" aria-expanded="false" hidden>More</button><div class="rp2">${r.avatar&&IM[r.avatar]?img(r.avatar,'Profile photo of '+r.name,{sizes:'48px',cls:'ra'}):`<span class="ra" aria-hidden="true">${esc(ini(r.name))}</span>`}<p><b>${esc(r.name)}</b><span>${r.source?esc(r.source)+' review':''}${r.trip?' · '+(r.tripSlug&&bySlug[r.tripSlug]?`<a href="${turl(bySlug[r.tripSlug])}">${esc(r.trip)}</a>`:esc(r.trip)):''}</span></p></div></div></div>`;
-  const btns=`<a class="btn" href="${S.map}" rel="noopener">Read our reviews on Google</a><a class="btn ol" href="${S.tripadvisor}" rel="noopener">TripAdvisor</a>`;
-  return (RV.length?rail('Guest Reviews','review',RV.map(one).join(''),'',{lead:'In their own words, from reviews our guests left on Google.',cls:' rvs'}):'')+
-    rail('From The Trail','photo',TRAIL.filter(([k])=>IM[k]).map(([k,a])=>`<div class="tp">${img(k,a,{sizes:'(min-width:1081px) 300px, (min-width:600px) 30vw, 72vw'})}</div>`).join(''),`<span class="row">${btns}</span>`,{cls:' trs'});
+  const btns=`<a class="btn" href="${S.map}" rel="noopener">Read our reviews on Google</a>`;
+  return (RV.length?rail('Guest Reviews','review',RV.map(one).join(''),'',{lead:'Real Stories From the Himalayan Trail',cls:' rvs'}):'')+
+    rail('Moments Above the Clouds','photo',TRAIL.filter(([k])=>IM[k]).map(([k,a])=>`<div class="tp">${img(k,a,{sizes:'(min-width:1081px) 300px, (min-width:600px) 30vw, 72vw'})}</div>`).join(''),`<span class="row">${btns}</span>`,{lead:'Postcards From Our Latest Treks',cls:' trs'});
 }
 /* one-row trek slider: works as a plain swipe row without JavaScript, app.js adds the loop, arrows and timer */
 const arrow=(c,n,p)=>`<button class="${c}" type="button" aria-label="${n}"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="${p}"/></svg></button>`;
@@ -178,8 +178,8 @@ main:`<div class="hero">${img(S.heroImage,'Two trekkers below the Annapurna rang
 slider('Top Guided Treks In Nepal',pick('popular'),undefined,{lead:'Annapurna, Everest and more.'})+
 activityBoxes()+
 regions()+
-`<div class="band">${slider('Short Treks',pick('short'),'<a class="btn ol" href="/trip/?d=5-9">All trips of 5 to 9 days</a>',{lead:'Five to eight days on the trail.'})}</div>`+
-slider('Pokhara Day Adventures',pick('thrills'),'<a class="btn ol" href="/activities/">All activities</a>',{lead:'One-day activities before or after your trek.'})+
+`<div class="band">${slider('Short Himalayan Treks, Extraordinary Experiences',pick('short'),'<a class="btn ol" href="/trip/?d=5-9">All trips of 5 to 9 days</a>',{lead:'Limited time? Experience the beauty of the Himalayas with unforgettable short trekking adventures.'})}</div>`+
+slider('Pokhara Day Adventures',pick('thrills'),'<a class="btn ol" href="/activities/">All activities</a>',{lead:'Discover the best outdoor activities, scenic escapes and adventure experiences in Pokhara.'})+
 why()+
 reviews()+
 rail('Travel Guides','article',blog.slice(0,6).map(p=>bcard(p).replace(/sizes="[^"]*"/,`sizes="${RS}"`)).join(''),'<a class="btn ol" href="/nepal-travel-guide/">All articles</a>')+
