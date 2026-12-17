@@ -50,7 +50,7 @@ function chart(t){
 }
 const pr=t=>price(t)?`${t.salePrice?`<s>${money(t.price)}</s> `:''}<b>${money(price(t))}</b>`:'<b>Ask for price</b>';
 function card(t,h='h3',eager){const a=maxAlt(t),r=region(t),d=diff(t);
-  return `<article class="card" data-n="${esc((t.title+' '+r?.name+' '+t.activities.join(' ')).toLowerCase())}" data-r="${t.destination.join(' ')}" data-d="${t.days}" data-p="${price(t)||0}" data-l="${t.difficulty[0]||''}"><a href="${turl(t)}">${img(t.image,t.imageAlt||t.title,{sizes:'(min-width:1000px) 290px, (min-width:600px) 46vw, 92vw',eager})}<div class="cb"><p class="cr">${esc(r?.name||'Nepal')}</p><${h}>${esc(t.title)}</${h}><p class="cf">${t.days} ${t.days===1?'day':'days'}${a?` · up to ${a.toLocaleString('en-US')} m`:''}${d?` · ${d.name}`:''}</p><p class="cp">${pr(t)}</p></div></a></article>`}
+  return `<article class="card tc" data-n="${esc((t.title+' '+r?.name+' '+t.activities.join(' ')).toLowerCase())}" data-r="${t.destination.join(' ')}" data-d="${t.days}" data-p="${price(t)||0}" data-l="${t.difficulty[0]||''}"><a href="${turl(t)}">${img(t.image,t.imageAlt||t.title,{sizes:'(min-width:1000px) 290px, (min-width:600px) 46vw, 92vw',eager})}<div class="cb"><p class="cr">${esc(r?.name||'Nepal')}</p><${h}>${esc(t.title)}</${h}><p class="cf">${t.days} ${t.days===1?'day':'days'}${a?` · up to ${a.toLocaleString('en-US')} m`:''}${d?` · ${d.name}`:''}</p><p class="cp">${pr(t)}</p></div></a></article>`}
 const grid=(l,h,c='')=>`<div class="grid${c}">${l.map(t=>card(t,h)).join('')}</div>`;
 const wa=m=>`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(m)}`;
 const dp=s=>DEST.find(d=>d.slug===s).path;
@@ -166,9 +166,8 @@ const regions=()=>rail('Explore Nepal’s Iconic Trekking Regions','region',Obje
 const WHY=[
 ['Local Mountain Guides','<path d="M4 25l8-5 7 4L31 6l10 5 9 12 8-9 2 12M27 13l6 3 8-5M33 16l-2 11M44 21l6 2M4 40l5-10 11 5 10-2 8-6 10 13M20 35l5 10M46 34l7-2 7 8"/><circle cx="12" cy="49" r="4"/><circle cx="32" cy="49" r="4"/><circle cx="52" cy="49" r="4"/><path d="M5 61v-1a7 7 0 0 1 14 0v1M25 61v-1a7 7 0 0 1 14 0v1M45 61v-1a7 7 0 0 1 14 0v1"/>'],
 ['Customizable Itineraries','<path d="M48 27S38 18 38 12a10 10 0 0 1 20 0c0 6-10 15-10 15zM14 59S5 51 5 45a9 9 0 0 1 18 0c0 6-9 14-9 14z"/><circle cx="48" cy="12" r="3.5"/><circle cx="14" cy="45" r="3"/><path stroke-dasharray="4 5" d="M43 27H25a8 8 0 0 0 0 16h22a8 8 0 0 1 0 16H19"/>'],
-['A Safe, Steady Pace','<path d="M4 47a28 28 0 0 1 56 0H46a14 14 0 0 0-28 0zM18 23l7 12M46 23l-7 12"/><path d="M30 52l13-12"/><circle cx="28.5" cy="53.5" r="2.5"/><path d="M8.5 39.5a3.5 3.5 0 0 0 6 1.5M28.5 26.5a4 4 0 0 0 7 0M49.5 41a3.5 3.5 0 0 0 6-1.5"/><path stroke-width="3" d="M10 35v.01M15 36v.01M29 22v.01M35 22v.01M49 36v.01M54 35v.01"/>'],
 ['Responsible Travel','<path d="M39 41V29c0-7-3-11-8-15M39 30c1-4 4-6 9-8M37 24C26 26 21 18 22 5c12 0 19 7 15 19zM42 28c-1-9 6-14 18-13-1 11-9 17-18 13z"/><path d="M3 38h17l13 9M18 45l13 10 15-2M51 52v.01M56 51l5-1"/>'],
-['Private Or Group Treks','<circle cx="32" cy="18" r="8"/><circle cx="12" cy="25" r="6"/><circle cx="52" cy="25" r="6"/><path d="M17 56V46a15 15 0 0 1 30 0v10zM11 52H3v-7a10 10 0 0 1 12-9.5M53 52h8v-7a10 10 0 0 0-12-9.5M26 45v11M38 45v11"/>']];
+['Private Or Group Treks Across Nepal','<circle cx="32" cy="18" r="8"/><circle cx="12" cy="25" r="6"/><circle cx="52" cy="25" r="6"/><path d="M17 56V46a15 15 0 0 1 30 0v10zM11 52H3v-7a10 10 0 0 1 12-9.5M53 52h8v-7a10 10 0 0 0-12-9.5M26 45v11M38 45v11"/>']];
 const why=()=>`<section class="w sec why"><div class="wi"><h2>Why Trek Nepal With Altitude Thrill Adventure?</h2></div><ul>${WHY.map(([t,i])=>`<li><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true">${i}</svg><h3>${t}</h3></li>`).join('')}</ul><p class="wm"><a class="btn ol" href="/why-us/">More reasons to trek with us</a></p></section>`;
 const pick=k=>S[k].map(s=>bySlug[s]);
 /* "Activities we offer" boxes: choose them in content/site.json, activityBoxes */
