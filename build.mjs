@@ -175,12 +175,12 @@ const activityBoxes=()=>rail('Adventure Activities in Nepal','activity',S.activi
 const sec=(h,l,u,n,c)=>`<section class="w sec"><div class="sh"><h2>${h}</h2>${u?`<a href="${u}">${n}</a>`:''}</div>${l?`<p class="sl">${l}</p>`:''}${c}</section>`;
 out('/',{title:S.homeTitle,desc:S.homeDescription,image:S.heroImage,ld:[{'@type':'WebSite','@id':S.url+'/#web',name:S.name,url:S.url+'/',publisher:{'@id':S.url+'/#org'}}],mod:trips.map(t=>t.modified).sort().at(-1),
 main:`<div class="hero">${img(S.heroImage,'Two trekkers below the Annapurna range on the Annapurna Circuit, Nepal',{eager:true})}<div class="w"><h1>Unfold Your Journey Among The Peaks</h1><p>Treks, climbs and adventure tours across Nepal, planned by a local team in Lakeside, Pokhara.</p><form action="/trip/" role="search" class="hs"><label class="vh" for="q">Search trips</label><input id="q" type="search" name="q" placeholder="Try Everest, Mardi or paragliding"><button class="btn">Find a trip</button></form></div></div>`+
+why()+
 slider('Top Guided Treks In Nepal',pick('popular'),undefined,{lead:'Annapurna, Everest and more.'})+
 activityBoxes()+
 regions()+
 `<div class="band">${slider('Short Himalayan Treks, Extraordinary Experiences',pick('short'),'<a class="btn ol" href="/trip/?d=5-9">All trips of 5 to 9 days</a>',{lead:'Limited time? Experience the beauty of the Himalayas with unforgettable short trekking adventures.'})}</div>`+
 slider('Pokhara Day Adventures',pick('thrills'),'<a class="btn ol" href="/activities/">All activities</a>',{lead:'Discover the best outdoor activities, scenic escapes and adventure experiences in Pokhara.'})+
-why()+
 reviews()+
 rail('Travel Guides','article',blog.slice(0,6).map(p=>bcard(p).replace(/sizes="[^"]*"/,`sizes="${RS}"`)).join(''),'<a class="btn ol" href="/nepal-travel-guide/">All articles</a>')+
 `<section class="w sec as"><h2>We Are Associated With</h2><ul>${[['ntb.svg','Nepal Tourism Board'],['nepal-government.webp','Government of Nepal'],['nma.svg','Nepal Mountaineering Association'],['taan.svg',"Trekking Agencies' Association of Nepal"],['keep.svg','Kathmandu Environmental Education Project']].map(([f,n])=>`<li><img src="/partners/${f}" width="96" height="80" loading="lazy" alt="${esc(n)}"></li>`).join('')}</ul></section>`});
